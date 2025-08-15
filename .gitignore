@@ -1,0 +1,12 @@
+# NetBeans
+build/
+nbproject/private/
+nbproject/genfiles.properties
+manifest.mf
+
+# Otros archivos generados
+*.class
+*.log
+/target/
+/.settings/
+/.idea/
